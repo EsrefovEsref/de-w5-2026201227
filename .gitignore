@@ -1,0 +1,9 @@
+trips_*/
+zones_*.csv
+out/
+spark-warehouse/
+metastore_db/
+derby.log
+.venv/
+__pycache__/
+.ipynb_checkpoints/ 
